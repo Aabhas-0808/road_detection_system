@@ -1,50 +1,65 @@
-#RoadScan - Road Damage Detection System
-A web app that detects road damage from images using AI. You just upload a photo of a road and it highlights all the damaged areas automatically with bounding boxes.
-Built this as a computer vision project to learn how object detection works in real world scenarios.
+# RoadScan - Road Damage Detection System
 
-What it does
+A web app that detects road damage from images using AI. You upload a photo of a road and it highlights all the damaged areas automatically with bounding boxes and confidence scores.
 
-Upload any road image in JPG or PNG format
-YOLOv8 scans the image and detects damaged areas
-Shows the result with bounding boxes and confidence scores
-You can download the output image directly
+---
 
+## Features
 
-Tech Stack
+- **Image Upload**: Users can upload any road image in JPG or PNG format.
+- **AI Detection**: YOLOv8 scans the image and detects all damaged areas automatically.
+- **Visual Output**: Results are shown with red bounding boxes and confidence scores on the image.
+- **Download Result**: Users can download the annotated output image directly.
 
-Python
-Flask
-YOLOv8 (Ultralytics)
-OpenCV
-HTML and CSS
+---
 
+## Technologies Used
 
-How to run it locally
-Clone the repo:
-bashgit clone https://github.com/Aabhas-0808/road-damage-detection.git
-cd road-damage-detection
-Install the dependencies:
-bashpip install -r requirements.txt
-Run the app:
-bashpython app.py
-Then open your browser and go to http://127.0.0.1:5000
+- **Flask**: A Python web framework used to build the backend.
+- **YOLOv8 (Ultralytics)**: For object detection and damage identification.
+- **OpenCV**: For drawing bounding boxes and processing the images.
+- **HTML/CSS**: For designing the user interface.
 
-Project Structure
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.10 or 3.11
+- pip
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/Aabhas-0808/road_detection_system.git
+cd road_detection_system
+```
+
+2. Install the dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the app:
+```bash
+python app.py
+```
+
+4. Open your browser and go to `http://127.0.0.1:5000`
+   
+
+---
+
+## Project Structure
 road_detection_system/
 ├── app.py
 ├── requirements.txt
 ├── templates/
 │   └── index.html
 └── static/
-    ├── uploads/
-    └── outputs/
-
-Requirements
-Make sure you have these installed:
-
-Python 3.10 or 3.11
-pip
-
-All other dependencies are in requirements.txt
+├── uploads/
+└── outputs/
 
 Made by Aabhas
