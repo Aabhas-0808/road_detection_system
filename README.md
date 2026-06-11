@@ -1,4 +1,4 @@
-RoadScan - Road Damage Detection System
+#RoadScan - Road Damage Detection System
 A web app that detects road damage from images using AI. You just upload a photo of a road and it highlights all the damaged areas automatically with bounding boxes.
 Built this as a computer vision project to learn how object detection works in real world scenarios.
 
