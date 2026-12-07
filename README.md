@@ -1,4 +1,5 @@
 # RoadScan - Road Damage Detection System
+<img width="1600" height="900" alt="0b264dd4-fbaf-4483-9bdb-df397a08d895" src="https://github.com/user-attachments/assets/4714d668-9471-4017-8f55-9b0e4e47314e" />
 
 A web app that detects road damage from images using AI. You upload a photo of a road and it highlights all the damaged areas automatically with bounding boxes and confidence scores.
 
